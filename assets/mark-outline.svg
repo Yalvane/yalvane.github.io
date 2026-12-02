@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="172 255 910 834">
+  <defs>
+    <path id="outline" pathLength="1" vector-effect="non-scaling-stroke"
+      d="M256 340H454C482 340 503 351 520 373L633 524L754 374C772 351 788 340 812 340H1002L718 707L717 858C717 881 707 896 690 905L531 1001C521 1007 511 1004 511 992V599L477 589C456 583 439 571 425 554Z"/>
+    <path id="fold" pathLength="1" vector-effect="non-scaling-stroke"
+      d="M425 554C440 573 457 583 478 590L669 645C704 655 719 671 719 691C718 715 694 736 668 755L540 848C521 863 512 882 511 902"/>
+  </defs>
+  <use href="#outline" fill="#fff"/>
+</svg>
